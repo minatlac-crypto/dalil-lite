@@ -28,29 +28,28 @@ Digital accessibility means that everyone can use applications and documents ind
 
 ## Environment (fill in before testing)
 
-| Item | Windows | Android |
-|------|---------|---------|
-| Device / model | | |
-| OS version / build (API level) | | |
-| Engine + version (e.g. flutter_tts x.y.z) | | |
-| Arabic voice name(s) found | | |
-| English voice name(s) found | | |
-| Screen reader + version | NVDA ___ / Narrator | TalkBack ___ |
-| Physical device or emulator? | | |
+| Item | Windows |
+|------|---------|
+| Device / model | Dell laptop (model: ______) |
+| OS version / build | Windows 10 Pro 22H2, build 19045.6466 |
+| Engine + version (e.g. flutter_tts x.y.z) | |
+| Arabic voice name(s) found | |
+| English voice name(s) found | |
+| Screen reader + version | NVDA 2025.3.3 / Narrator |
 
 ## Results (Pass / Fail / Blocked, plus the measured value)
 
-| Req | Windows AR | Windows EN | Android AR | Android EN | Notes |
-|-----|-----------|-----------|-----------|-----------|-------|
-| TTS-01 read aloud (P1/P2) | | | | | |
-| TTS-02 start latency (s) | | | | | |
-| TTS-03 pause latency (s) | | | | | |
-| TTS-04 resume position (3 pause points, P5) | | | | | |
-| TTS-05 speeds tested (raw values) | | | | | |
-| TTS-06 progress granularity (none / sentence / word) | | | | | |
-| TTS-07 interruption | | | | | |
-| TTS-08 screen-reader coexistence | | | | | |
-| TTS-09 mixed text (P3) | | | | | |
-| TTS-10 numbers/dates (P4) | | | | | |
+| Req | Windows AR | Windows EN | Notes |
+|-----|-----------|-----------|-------|
+| TTS-01 read aloud (P1/P2) | | | |
+| TTS-02 start latency (s) | | | |
+| TTS-03 pause latency (s) | | | |
+| TTS-04 resume position (3 pause points, P5) | | | |
+| TTS-05 speeds tested (raw values) | | | |
+| TTS-06 progress granularity (none / sentence / word) | | | |
+| TTS-07 interruption | | | |
+| TTS-08 screen-reader coexistence | | | |
+| TTS-09 mixed text (P3) | | | |
+| TTS-10 numbers/dates (P4) | | | |
 
 **Blockers logged:** _(list any Blocked Must requirement and the fallback chosen)_
